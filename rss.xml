@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI 游戏工具集 · AI 游戏快讯</title>
+    <link>https://www.mindorabot.com/news/</link>
+    <description>AI 游戏工具集聚焦「用 AI 制作游戏」：收录 AI 美术生成、AI 三维、AI 配音、AI 代码与 NPC 等创作全链路工具，聚合 AI 游戏快讯并写成中文文章，附中文实操教程，全部由 AI 机器人每日维护并自动发布。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sat, 12 Dec 2026 13:48:07 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[索尼 PlayStation CTO 维列加斯：AI 有望缓解游戏开发成本危机]]></title>
+      <link><![CDATA[https://www.ithome.com/1/040/882.htm]]></link>
+      <guid isPermaLink="false">2026-12-12-playstation-cto-ai-9d3fcc</guid>
+      <pubDate>Sat, 12 Dec 2026 04:13:19 GMT</pubDate>
+      <description><![CDATA[IT之家 12 月 12 日消息，今天（12 日）上午，据外媒 Gamesradar+ 报道，过去几年，游戏行业的一个明显趋势是，大大小小的游戏公司都在积极押注 AI，希望借此解决行业面临的种种难题。其中最突出的问题之一就是 开发预算危机 ：尽管游戏仍然能够创造巨额收入，但现代游戏的 开发成本和周期却越来越高 ，3A 大作尤甚。 这一困境并非个别公司的问题，PlayStation 同样如此。PS5 推出以来，PlayStation 虽然]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[AI VTuber Neuro-Sama 从节奏游戏机器人走向线下演唱会]]></title>
+      <link><![CDATA[https://www.gamespot.com/articles/ai-vtuber-neuro-sama-accused-me-of-being-an-ai-during-our-interview-about-her-upcoming-concert/]]></link>
+      <guid isPermaLink="false">2026-12-11-ai-vtuber-neuro-sama-accused-bc94d4</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[GameSpot 采访了 AI VTuber Neuro-Sama 的创作者 Vedal。她早于 ChatGPT 走红，源自 2020 年左右的公交站创意和节奏游戏机器人，如今正筹备在洛杉矶举办现场演唱会。这展示了 AI 角色从游戏化互动载体走向实时表演的路径，对游戏中的智能体设计具有参考价值。]]></description>
+      <source url="https://www.mindorabot.com/news/">GameSpot</source>
+    </item>
+    <item>
+      <title><![CDATA[星图游戏嘉年华聚焦 AI 创作项目与独立游戏孵化]]></title>
+      <link><![CDATA[https://www.yystv.cn/p/14742]]></link>
+      <guid isPermaLink="false">2026-12-11-4divinity-200-866953</guid>
+      <pubDate>Fri, 11 Dec 2026 11:40:00 GMT</pubDate>
+      <description><![CDATA[2026 星图游戏嘉年华将于 12 月 18 日至 20 日在上海举办，200 余款游戏集中参展。波克将展示 AI 创作、公益教育与职业技能主题项目，开拓芯则带来 15 款获投资支持的游戏，为开发者观察 AI 与游戏制作结合的项目形态提供窗口。]]></description>
+      <source url="https://www.mindorabot.com/news/">游研社</source>
+    </item>
+    <item>
+      <title><![CDATA[Unreal Engine 5.9 推出 AI 智能体工作流与多模态生成]]></title>
+      <link><![CDATA[https://80.lv/articles/unreal-engine-5-9-is-here-with-ai-tools-browser-builds-new-license/]]></link>
+      <guid isPermaLink="false">2026-12-11-unreal-engine-is-ai-tools-ac5e7a</guid>
+      <pubDate>Fri, 11 Dec 2026 10:54:00 GMT</pubDate>
+      <description><![CDATA[Unreal Engine 5.9 将 AI 智能体、Python 自动化和编辑器内资产生成整合进 Unreal，并支持持续连接的智能体会话。开发者可让智能体读取视口、执行渲染与测试任务，或通过文字、参考图和场景生成图像、3D 网格与视频，直接影响游戏制作流程。]]></description>
+      <source url="https://www.mindorabot.com/news/">80 Level</source>
+    </item>
+    <item>
+      <title><![CDATA[独立游戏因担忧 AI 克隆取消试玩版，首日售出百万份]]></title>
+      <link><![CDATA[https://80.lv/articles/indie-game-that-skipped-demo-release-due-to-possible-ai-clones-sold-1m-copies-in-a-day/]]></link>
+      <guid isPermaLink="false">2026-12-11-indie-game-skipped-demo-release-78e0be</guid>
+      <pubDate>Fri, 11 Dec 2026 10:13:00 GMT</pubDate>
+      <description><![CDATA[俄罗斯独立游戏《Drunken Goddess Reflux》因担心试玩内容被 AI 或其他工具快速模仿，原计划于 10 月登陆 Steam 的试玩版被取消。开发团队改为邀请有限玩家参加封闭试玩，游戏正式上线后一天售出 100 万份，并获得大量好评。]]></description>
+      <source url="https://www.mindorabot.com/news/">80 Level</source>
+    </item>
+    <item>
+      <title><![CDATA[Episode 25: “你根本不懂东北”：谁有资格解释一个地方？和清华历史学者宋念申聊聊人为什么要研究任何事]]></title>
+      <link><![CDATA[https://www.gcores.com/radios/223451]]></link>
+      <guid isPermaLink="false">2026-12-11-episode-25-4bf98e</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[本期嘉宾是历史学者宋念申。他最近的新书《西塔》很受欢迎，此前他也著有《划界》《制造亚洲》《发现东亚》等作品。不过这期对谈并不以聊书为主。 在汉洋看来，宋老师是一位非常「奇特」的学者：当今天许多研究都在聚焦越来越细小的切片时，他始终在追问那些大问题：现代国家如何形成，国与国之间怎样划界，「亚洲」这个词又究竟意味着什么？ 这期节目我们从东北聊起，东北究竟可以怎样想象；作为学者，该如何找到自己的志趣与研究方向；以及面对 AI 的冲击，我们还有]]></description>
+      <source url="https://www.mindorabot.com/news/">机核</source>
+    </item>
+    <item>
+      <title><![CDATA[生产力 AI 跑通编程闭环，游戏开发如何接入]]></title>
+      <link><![CDATA[https://www.qbitai.com/2026/12/516554.html]]></link>
+      <guid isPermaLink="false">2026-12-11-ceo-2026-ai-6ec566</guid>
+      <pubDate>Fri, 11 Dec 2026 08:36:54 GMT</pubDate>
+      <description><![CDATA[网易有道 CEO 周枫在年终观察中指出，编程、视频生产与数学研究已率先形成生产力 AI。其核心是以 Harness 承载工具，通过长程迭代和自动评估反馈闭环完成工作。编程方式的变化，也正为游戏代码、动画与内容管线引入 AI 协作提供参照。]]></description>
+      <source url="https://www.mindorabot.com/news/">量子位</source>
+    </item>
+    <item>
+      <title><![CDATA[Hitchhiking Narrative Adventure Road 96 Is Getting An Animated Film Adaptation]]></title>
+      <link><![CDATA[https://gameinformer.com/2026/12/10/hitchhiking-narrative-adventure-road-96-is-getting-an-animated-film-adaptation]]></link>
+      <guid isPermaLink="false">2026-12-10-hitchhiking-narrative-adventure-road-96-45c651</guid>
+      <pubDate>Thu, 10 Dec 2026 18:43:00 GMT</pubDate>
+      <description><![CDATA[The 2021 narrative adventure game Road 96 is being adapted into an animated film. The movie is a collaboration between developer Digixart and the Academy Award-winning Sacrebleu Productions. Sacrebleu Productions is the ]]></description>
+      <source url="https://www.mindorabot.com/news/">Game Informer</source>
+    </item>
+    <item>
+      <title><![CDATA[Google Playground 扩展至 30 多个国家与 40 多种语言]]></title>
+      <link><![CDATA[https://blog.google/innovation-and-ai/technology/ai/playground-expansion/]]></link>
+      <guid isPermaLink="false">2026-12-10-playground-is-expanding-to-countries-012f07</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description><![CDATA[Google 将无代码浏览器游戏创作平台 Playground 扩展至 30 多个新国家，并支持 40 多种语言。创作者只需描述游戏概念，即可借助 AI 完成制作，通过链接分享、接入排行榜，并同时面向移动端与桌面端发布。]]></description>
+      <source url="https://www.mindorabot.com/news/">Google AI</source>
+    </item>
+    <item>
+      <title><![CDATA[PlayStation Studios CTO：膨胀的游戏预算已成行业风险]]></title>
+      <link><![CDATA[https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/]]></link>
+      <guid isPermaLink="false">2026-12-10-playstation-studios-cto-warns-ballooning-0e847d</guid>
+      <pubDate>Thu, 10 Dec 2026 15:32:31 GMT</pubDate>
+      <description><![CDATA[PlayStation Studios CTO Luis Villegas 表示，部分工作室正因预算持续膨胀而重新考虑项目规模，并将 AI 视为解决问题的关键方向。消息直接触及大型工作室如何利用 AI 控制开发成本，以及独立团队能否借此压缩制作周期。]]></description>
+      <source url="https://www.mindorabot.com/news/">PC Gamer</source>
+    </item>
+    <item>
+      <title><![CDATA[PlayStation 将 AI 引入开发流程，目标是提效而非替代员工]]></title>
+      <link><![CDATA[https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people]]></link>
+      <guid isPermaLink="false">2026-12-10-playstation-using-ai-tools-in-426b94</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[PlayStation CTO Luis Villegas 表示，团队正在开发流程中采用 AI 工具，以提升工作效率，同时强调这些工具并非用于取代人员。对独立开发者和技术团队而言，这释放出一个明确信号：AI 正从试验性功能进入平台方的日常制作工作流。]]></description>
+      <source url="https://www.mindorabot.com/news/">GamesIndustry.biz</source>
+    </item>
+    <item>
+      <title><![CDATA[CD Projekt Red 据报研发 AI 工具，强调玩家所见由人创作]]></title>
+      <link><![CDATA[https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people]]></link>
+      <guid isPermaLink="false">2026-12-10-cd-projekt-red-reportedly-developing-08b673</guid>
+      <pubDate>Thu, 10 Dec 2026 13:53:10 GMT</pubDate>
+      <description><![CDATA[CD Projekt Red 据报正在开发 AI 工具以提升效率，同时强调最终呈现给玩家的内容仍由人创作、为玩家而作。消息尚未披露工具用途，却反映出大型开发商正在内部建设 AI 能力，并把人工主导作为对外沟通的重要边界。]]></description>
+      <source url="https://www.mindorabot.com/news/">Eurogamer</source>
+    </item>
+    <item>
+      <title><![CDATA[Twin Peaks is finally getting an official videogame with the David Lynch estat…]]></title>
+      <link><![CDATA[https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge]]></link>
+      <guid isPermaLink="false">2026-12-10-twin-peaks-is-finally-getting-446c31</guid>
+      <pubDate>Thu, 10 Dec 2026 11:20:00 GMT</pubDate>
+      <description><![CDATA[I have watched about half of the first season of Twin Peaks, and have come to understand three things 1) FBI special agent Dale Cooper is a loveable kook, just a real neat little guy 2) coffee, cherry pie and doughnuts a]]></description>
+      <source url="https://www.mindorabot.com/news/">Rock Paper Shotgun</source>
+    </item>
+    <item>
+      <title><![CDATA[Paradox 多支团队拥抱 Claude，《Europa Universalis 5》总监称 AI 旨在保岗]]></title>
+      <link><![CDATA[https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/]]></link>
+      <guid isPermaLink="false">2026-12-09-europa-universalis-5s-game-director-41dfff</guid>
+      <pubDate>Wed, 09 Dec 2026 16:37:11 GMT</pubDate>
+      <description><![CDATA[Paradox 旗下《Europa Universalis 5》《CK3》《 Stellaris》《Victoria》《Afterworld》和《Age of Wonders》团队均已使用 AI。其游戏总监表示，希望借助 AI 保住岗位，并反对将这类应用简单归为企业贪婪。]]></description>
+      <source url="https://www.mindorabot.com/news/">PC Gamer</source>
+    </item>
+    <item>
+      <title><![CDATA[Lumine 2打通《赛博朋克2077》，游戏Agent先瞄准QA]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535133.html]]></link>
+      <guid isPermaLink="false">2026-12-09-9b-24-2077-7d316d</guid>
+      <pubDate>Wed, 09 Dec 2026 11:27:11 GMT</pubDate>
+      <description><![CDATA[开源通用游戏智能体 Lumine 2 以 9B 模型、纯视觉与键鼠操作完成《赛博朋克2077》主线。其长程记忆、目标跟踪和实时对抗仍有明显短板，但对独立开发者和厂商而言，近期更现实的落点是单机流程自动化测试与重复性 QA。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[一人借助生成式AI开发《Lost Bitcoin》，4天卖约7万份]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535132.html]]></link>
+      <guid isPermaLink="false">2026-12-09-ai-d8c25c</guid>
+      <pubDate>Wed, 09 Dec 2026 11:06:49 GMT</pubDate>
+      <description><![CDATA[独立游戏《Lost Bitcoin》由 Velto Games 一人研发发行，开发者称几乎所有游戏内容都借助生成式AI制作。产品首发后获得约6.74万至7.36万份的第三方估算销量，也暴露出AI辅助开发能否真正压缩成本，还取决于玩法设计、质量控制和发行执行。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[AI时代，游戏创业者涌向新型孵化器]]></title>
+      <link><![CDATA[http://www.chuapp.com/article/291822.html]]></link>
+      <guid isPermaLink="false">2026-12-09-ai-b6dd39</guid>
+      <pubDate>Wed, 09 Dec 2026 09:39:32 GMT</pubDate>
+      <description><![CDATA[北京曜盟公会游戏电竞孵化器已吸引二三十个微小型游戏团队入驻，并计划建设动捕棚、提供可租赁机器人。AI正在改变单人或小团队完成游戏开发的方式，也让政府与行业机构开始提供更聚焦的扶持资源。]]></description>
+      <source url="https://www.mindorabot.com/news/">触乐</source>
+    </item>
+    <item>
+      <title><![CDATA[Magnitude 0.3.20 升级本地推理，RTX 5090 生成速度达每秒 710 词元]]></title>
+      <link><![CDATA[https://www.ithome.com/1/038/982.htm]]></link>
+      <guid isPermaLink="false">2026-12-09-20-magnitude-qwen4-rtx-5090-2a09c5</guid>
+      <pubDate>Wed, 09 Dec 2026 00:56:32 GMT</pubDate>
+      <description><![CDATA[开源本地推理引擎 Magnitude 发布 0.3.20，通过重写计算例程和利用 Qwen4 混合专家架构，在多款消费级设备上将文本生成速度提升 31% 至 214%。这一升级有望降低独立开发者运行本地大模型、为游戏生成文本、代码和语音素材的算力与等待成本。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[Paradox 多款游戏公开 AI 使用方式并强化质检]]></title>
+      <link><![CDATA[https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it]]></link>
+      <guid isPermaLink="false">2026-12-08-following-crusader-king-3s-ai-d64249</guid>
+      <pubDate>Tue, 08 Dec 2026 19:11:30 GMT</pubDate>
+      <description><![CDATA[在《Crusader Kings 3》使用 AI 协助撰写 DLC 引发争议后，Paradox旗下《Stellaris》《Victoria 3》等项目陆续说明各自使用 AI 的方式与原因。开发负责人同时承认质量问题，并宣布提高各团队标准、强化质量控制。]]></description>
+      <source url="https://www.mindorabot.com/news/">Rock Paper Shotgun</source>
+    </item>
+    <item>
+      <title><![CDATA[2027 BAFTA 游戏奖提名公布，AI 争议作品仍获认可]]></title>
+      <link><![CDATA[https://gameinformer.com/2026/12/08/grand-theft-auto-vi-007-first-light-and-star-wars-galactic-racer-lead-the-2027-bafta]]></link>
+      <guid isPermaLink="false">2026-12-08-grand-theft-auto-vi-007-3902b0</guid>
+      <pubDate>Tue, 08 Dec 2026 18:47:00 GMT</pubDate>
+      <description><![CDATA[2027 BAFTA 游戏奖公布超过 60 款入围作品，《Grand Theft Auto VI》以 12 项提名领跑，《007 First Light》和《Star Wars: Galactic Racer》紧随其后。曾因开发中使用 AI 引发争议的《Big Walk》，与《Resident Evil Requiem》各获 8 项提名。]]></description>
+      <source url="https://www.mindorabot.com/news/">Game Informer</source>
+    </item>
+    <item>
+      <title><![CDATA[《巫师 4》开发商将 AI 用于提效，而非创意生成]]></title>
+      <link><![CDATA[https://www.gamespot.com/articles/witcher-4-dev-is-embracing-ai-for-efficiency-not-creativity-studio-claims/]]></link>
+      <guid isPermaLink="false">2026-12-08-witcher-dev-is-embracing-ai-b09b73</guid>
+      <pubDate>Tue, 08 Dec 2026 17:11:38 GMT</pubDate>
+      <description><![CDATA[CD Projekt Red 正开发新的 AI 工具，主要用于提升工作室的非创意环节效率，而非直接制作美术或游戏资产。对独立团队而言，这释放出一个清晰信号：游戏制作中的 AI 应用正在从“生成内容”拓展到流程优化。]]></description>
+      <source url="https://www.mindorabot.com/news/">GameSpot</source>
+    </item>
+    <item>
+      <title><![CDATA[AI 语音输入法加速意图输入，为游戏自然语言工作流补上入口]]></title>
+      <link><![CDATA[https://www.qbitai.com/2026/12/516032.html]]></link>
+      <guid isPermaLink="false">2026-12-08-ai-15-067fd2</guid>
+      <pubDate>Tue, 08 Dec 2026 15:31:18 GMT</pubDate>
+      <description><![CDATA[网易有道的 AI 语音输入法“叭哥说”支持移动端和 PC 端、数据不上云，并借助大模型整理停顿、重复和改口等自然表达。对游戏开发者而言，这类工具可能缩短与 AI 编程助手、美术工具和 NPC 系统沟通需求的描述时间。]]></description>
+      <source url="https://www.mindorabot.com/news/">量子位</source>
+    </item>
+    <item>
+      <title><![CDATA[Tripo AI 发布 H3.5：面向 3D 原生、可直接打印的高保真基础模型]]></title>
+      <link><![CDATA[https://gamesbeat.com/tripo-ai-unveils-h3-5-its-print-ready-true-fidelity-frontier-3d-native-foundation-model/]]></link>
+      <guid isPermaLink="false">2026-12-08-tripo-ai-unveils-h3-print-94d366</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description><![CDATA[3D 内容生成公司 Tripo AI 推出最新一代 3D 原生基础模型 H3.5，主打「真实保真」与「可打印」两大特性，被定位为面向前沿 3D 创作的基础模型。对游戏开发者而言，这类模型意味着从文本/图片到可用三维资产的路径进一步缩短，AI 资产生成正在从概念验证走向可直接进入管线的交付物。]]></description>
+      <source url="https://www.mindorabot.com/news/">GamesBeat</source>
+    </item>
+    <item>
+      <title><![CDATA[京粤游戏安全交流会聚焦 AI 时代攻防实践]]></title>
+      <link><![CDATA[https://www.yystv.cn/p/14718]]></link>
+      <guid isPermaLink="false">2026-12-08-yystv-7f5dc7</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description><![CDATA[2026 游戏安全区域协作分享交流会北京站举行，京粤两地游戏企业及安全技术专家围绕 AI 时代的游戏安全攻防实践展开研讨。议题直接关联游戏开发与运营中的安全流程，为使用 AI 制作游戏的团队识别风险、完善协作机制提供参考。]]></description>
+      <source url="https://www.mindorabot.com/news/">游研社</source>
+    </item>
+    <item>
+      <title><![CDATA[两人团队用AI做派对游戏，4600万流水背后的成本账]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535126.html]]></link>
+      <guid isPermaLink="false">2026-12-08-4600-ai-befd84</guid>
+      <pubDate>Tue, 08 Dec 2026 10:41:06 GMT</pubDate>
+      <description><![CDATA[两人开发的AI派对游戏《Scam With Your Friends》上线一个半月下载量破100万，第三方估算流水约660万美元。团队却在发售日发起众筹，以填补实时AI调用产生的现金流缺口，展示了AI原生玩法与成本压力并存的商业现实。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[《雷曼：传奇再叙》彩蛋讽刺游戏公司滥用生成式 AI]]></title>
+      <link><![CDATA[https://www.ithome.com/1/038/701.htm]]></link>
+      <guid isPermaLink="false">2026-12-08-ai-5797f1</guid>
+      <pubDate>Tue, 08 Dec 2026 08:11:26 GMT</pubDate>
+      <description><![CDATA[玩家在育碧《雷曼：传奇再叙》中发现隐藏语音彩蛋，内容影射游戏公司大量采用生成式 AI、裁减开发者，并以“开发者也是人”为核心表达不满。这一事件把行业对 AI 降本、岗位替代和创作归属的焦虑，直接带进了玩家可见的作品之中。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[索尼自适应超分辨率专利：PS6或以AI实现4K 120FPS]]></title>
+      <link><![CDATA[https://www.ithome.com/1/038/482.htm]]></link>
+      <guid isPermaLink="false">2026-12-08-ps6-ai-4k-120fps-3244f3</guid>
+      <pubDate>Tue, 08 Dec 2026 03:53:28 GMT</pubDate>
+      <description><![CDATA[索尼获得一项自适应超分辨率技术专利公开，拟在游戏中按场景与物体可见性，对即将显示的纹理和模型子单元进行AI增强，以减少无效运算并维持目标帧率。该思路可能影响PS6的渲染管线、画质策略与开发适配。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[《Rayman Legends Retold》藏入反 AI 宣言，玩家抵制生成式开发]]></title>
+      <link><![CDATA[https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/]]></link>
+      <guid isPermaLink="false">2026-12-08-someone-hid-an-anti-ai-1c3cf8</guid>
+      <pubDate>Tue, 08 Dec 2026 00:39:07 GMT</pubDate>
+      <description><![CDATA[《Rayman Legends Retold》被玩家通过复杂作弊码解锁隐藏信息，并借无障碍文字转语音功能喊出反 AI 宣言。这不只是游戏彩蛋，也暴露玩家对 AI 介入开发过程、削弱原创性的警惕。]]></description>
+      <source url="https://www.mindorabot.com/news/">PC Gamer</source>
+    </item>
+    <item>
+      <title><![CDATA[EA《Iron Man》的生成式 AI 披露引发争议]]></title>
+      <link><![CDATA[https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man]]></link>
+      <guid isPermaLink="false">2026-12-07-gen-ai-may-used-in-7c8537</guid>
+      <pubDate>Mon, 07 Dec 2026 17:57:40 GMT</pubDate>
+      <description><![CDATA[EA 在《Iron Man》的 Steam 页面使用了含义模糊的披露，称生成式 AI“可能被使用”，随后相关表述似乎被删除。事件虽未说明 AI 参与了哪些环节，却直接触及大型工作室如何披露 AI 参与游戏制作，以及玩家和开发者应如何看待这一新惯例。]]></description>
+      <source url="https://www.mindorabot.com/news/">Eurogamer</source>
+    </item>
+    <item>
+      <title><![CDATA[EA 老将谈 AI 工具：制作提效不能牺牲游戏设计]]></title>
+      <link><![CDATA[https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design]]></link>
+      <guid isPermaLink="false">2026-12-07-games-delays-of-year-usually-ea252f</guid>
+      <pubDate>Mon, 07 Dec 2026 17:20:50 GMT</pubDate>
+      <description><![CDATA[EA 资深从业者 Bing Gordon 与 Danny Bilson 在访谈中讨论游戏制作、延期、GTA 6 与 Saints Row，并谈到 AI 工具将如何改变开发方式。他们的核心判断是，拖延一年的项目通常会变差；对开发者而言，AI 的价值在于改善生产体系，而非掩盖设计问题。]]></description>
+      <source url="https://www.mindorabot.com/news/">GamesIndustry.biz</source>
+    </item>
+    <item>
+      <title><![CDATA[欧洲游戏业忠诚度创新低，AI 与裁员压力并存]]></title>
+      <link><![CDATA[https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/]]></link>
+      <guid isPermaLink="false">2026-12-07-in-2026-games-industry-loyalty-601443</guid>
+      <pubDate>Mon, 07 Dec 2026 15:41:00 GMT</pubDate>
+      <description><![CDATA[InGame Job 的第十届欧洲游戏行业就业调查覆盖 1,829 名从业者，显示员工忠诚度连续第三年下降，过去一年有 30% 受访者遭裁员，职位安全感降至 2.05/5。报告还追踪 AI 采用情况，反映自动化预期正与组织收缩同时发生，直接影响开发者职业与团队决策。]]></description>
+      <source url="https://www.mindorabot.com/news/">80 Level</source>
+    </item>
+    <item>
+      <title><![CDATA[AI时代，游戏品质仍由人的创造力与品味决定]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535124.html]]></link>
+      <guid isPermaLink="false">2026-12-07-gamerbee-b0f433</guid>
+      <pubDate>Mon, 07 Dec 2026 14:50:51 GMT</pubDate>
+      <description><![CDATA[Supercell CEO Ilkka Paananen在Slush大会上表示，尽管AI不断发展，人类独有的创造力与品味仍是公司的核心。国内新品市场同时出现多家厂商集中上线、版号密集获批与海外工作室收缩调整，为开发者评估AI辅助生产与组织调整提供了现实样本。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[Epic 否认改变《Fortnite》支持 AI 的立场]]></title>
+      <link><![CDATA[https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/]]></link>
+      <guid isPermaLink="false">2026-12-07-epic-games-boss-doubles-down-113ffd</guid>
+      <pubDate>Mon, 07 Dec 2026 14:05:19 GMT</pubDate>
+      <description><![CDATA[Epic Games CEO Tim Sweeney 否认公司计划改变支持 AI 用于游戏开发的立场，称相关传闻“完全不是真的”。这一回应发生在玩家抵制与质疑升温之际，而《Fortnite》的玩家数量仍创下纪录。对开发团队而言，它凸显了 AI 制作政策、玩家接受度与商业表现之间的张力。]]></description>
+      <source url="https://www.mindorabot.com/news/">GameSpot</source>
+    </item>
+    <item>
+      <title><![CDATA[零经验开发者用AI做《Slotbound》，首周销量突破20万份]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535122.html]]></link>
+      <guid isPermaLink="false">2026-12-07-20-ai-slotbound-e647fd</guid>
+      <pubDate>Mon, 07 Dec 2026 11:55:45 GMT</pubDate>
+      <description><![CDATA[《Slotbound》开发者金敏没有游戏行业经验，主要依靠AI编程工具完成代码开发。这款融合老虎机、自走棋与Roguelike的游戏在Steam发售一周突破20万份，展示了生成式AI降低独立游戏制作门槛的潜力。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[《跑车浪漫旅 7》将继续完善 Sophy AI 赛车系统]]></title>
+      <link><![CDATA[https://www.ithome.com/1/038/258.htm]]></link>
+      <guid isPermaLink="false">2026-12-07-ithome-b6e641</guid>
+      <pubDate>Mon, 07 Dec 2026 11:53:40 GMT</pubDate>
+      <description><![CDATA[《跑车浪漫旅 7》制作人山内一典表示，团队暂时没有推出正统新作的计划，将继续支持仍在增长的用户规模。他估计游戏完成度约为 85%，后续重点包括持续增加内容和提升 Gran Turismo Sophy AI 赛车系统的质量。该表态直接关系现有赛车 AI 的长期打磨。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[Steam 收紧新游审核，最低配置申报考验 AI 开发质量]]></title>
+      <link><![CDATA[https://www.ithome.com/1/038/102.htm]]></link>
+      <guid isPermaLink="false">2026-12-07-steam-218144</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:09 GMT</pubDate>
+      <description><![CDATA[Steam 新增游戏最低配置必填要求，并要求审核人员通过 Steam 启动游戏、运行至少五分钟，同时检查再发行组件和成就配置。报道认为，生成式 AI 提升开发效率可能是审核积压的重要原因。对独立开发者而言，效率红利正与更严格的发布质检相遇。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[Tabletop Simulator 2.0 引发 AI 质疑，开发者称未使用 AI 资产]]></title>
+      <link><![CDATA[https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/]]></link>
+      <guid isPermaLink="false">2026-12-06-tabletop-simulator-creator-declares-game-a6c49c</guid>
+      <pubDate>Sun, 06 Dec 2026 13:03:57 GMT</pubDate>
+      <description><![CDATA[Tabletop Simulator 的大幅更新 2.0 引发社区对素材是否由 AI 生成的怀疑。创作者随后声明，游戏中的内容全部由人工制作，未使用任何 AI 资产。这件事直接触及 AI 美术的版权披露、信任与玩家抵制风险。]]></description>
+      <source url="https://www.mindorabot.com/news/">PC Gamer</source>
+    </item>
+    <item>
+      <title><![CDATA[Steam 单月新增内容破万，AI 垃圾内容挤压独立游戏曝光]]></title>
+      <link><![CDATA[https://www.ithome.com/1/037/650.htm]]></link>
+      <guid isPermaLink="false">2026-12-06-steam-2026-11-9000-10-9061a6</guid>
+      <pubDate>Sun, 06 Dec 2026 04:16:42 GMT</pubDate>
+      <description><![CDATA[Alinea Analytics 统计显示，Steam 在 2026 年 11 月上线 11,127 项游戏、试玩版及 DLC，其中仅约 17% 的峰值同时在线人数超过 10 人。AI 生成内容和低质量作品大量涌入，不仅增加审核压力，也让优质游戏更难获得商店推荐、社区讨论和愿望单转化。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[《Crusader Kings 3》总监承认用 AI 编写未达标剧情]]></title>
+      <link><![CDATA[https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes]]></link>
+      <guid isPermaLink="false">2026-12-04-crusader-kings-game-director-admits-8ce0af</guid>
+      <pubDate>Fri, 04 Dec 2026 20:08:50 GMT</pubDate>
+      <description><![CDATA[《Crusader Kings 3》的 Silk and Silver 更新被曝包含由 AI 参与编写的事件场景，并引发玩家反弹。游戏总监 Alexander Oltner 随后承认这些内容由他处理，确认其未达到工作室质量标准，相关场景将被移除，凸显玩家对 AI 生成剧情的敏感度。]]></description>
+      <source url="https://www.mindorabot.com/news/">Eurogamer</source>
+    </item>
+    <item>
+      <title><![CDATA[Bing Gordon：AI 正把游戏娱乐变成“工厂化生产”]]></title>
+      <link><![CDATA[https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model]]></link>
+      <guid isPermaLink="false">2026-12-04-theyre-making-entertainment-in-factory-b0306f</guid>
+      <pubDate>Fri, 04 Dec 2026 17:05:00 GMT</pubDate>
+      <description><![CDATA[EA 前首席创意官 Bing Gordon 与资深电影编剧 Danny Bilson 认为，AI 工具正推动游戏开发从工作室式创作转向更接近 Hollywood 的分工体系。对独立开发者而言，这意味着 AI 能力可能像标准化制作管线一样进入内容生产，但团队仍需负责方向、整合与质量。]]></description>
+      <source url="https://www.mindorabot.com/news/">GamesIndustry.biz</source>
+    </item>
+  </channel>
+</rss>

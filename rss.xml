@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI 游戏工具集 · AI 游戏快讯</title>
+    <link>https://www.mindorabot.com/news/</link>
+    <description>AI 游戏工具集聚焦「用 AI 制作游戏」：收录 AI 美术生成、AI 三维、AI 配音、AI 代码与 NPC 等创作全链路工具，聚合 AI 游戏快讯并写成中文文章，附中文实操教程，全部由 AI 机器人每日维护并自动发布。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sat, 02 Jan 2027 13:38:52 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Steam 2026 年新游生成式 AI 披露率达 44.4%]]></title>
+      <link><![CDATA[https://www.ithome.com/1/050/998.htm]]></link>
+      <guid isPermaLink="false">2027-01-02-steam-2026-44-ai-d8d378</guid>
+      <pubDate>Sat, 02 Jan 2027 13:10:57 GMT</pubDate>
+      <description><![CDATA[SteamDB 数据显示，Steam 在 2026 年发行 36,144 款新游，同比增长约 71%；其中约 15,860 款在商店页披露使用生成式 AI 内容，占比 44.4%。供给激增并未同步转化为玩家注意力，AI 已成为游戏制作与发行竞争中的重要变量。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[AI 重绘游戏 UI 素材引版权争议，开发者如何取得授权]]></title>
+      <link><![CDATA[https://www.ithome.com/1/050/969.htm]]></link>
+      <guid isPermaLink="false">2027-01-02-ui-ai-3155a9</guid>
+      <pubDate>Sat, 02 Jan 2027 08:54:48 GMT</pubDate>
+      <description><![CDATA[Game UI Database 创建者指控，OpenGame 抓取其站点素材并经 AI 重绘后推出同名数据库。事件显示，游戏 UI 数据集正成为 AI 辅助开发的重要资源，而训练与生成素材的来源、授权、品牌混淆和下架机制，都可能直接影响独立开发者的制作流程。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[全面拥抱 AI 的中小团队，为何反而失去了睡眠]]></title>
+      <link><![CDATA[http://www.chuapp.com/article/291881.html]]></link>
+      <guid isPermaLink="false">2027-01-02-2026-10-72de27</guid>
+      <pubDate>Sat, 02 Jan 2027 08:44:04 GMT</pubDate>
+      <description><![CDATA[触乐年度文章将 AI 冲击下的中小游戏团队列为重点观察对象：效率提升后，团队同时要管理更多 AI 窗口，并与额度赛跑。案例显示，AI 扩大了团队的内容产能，也把瓶颈从执行转移到任务拆分、结果验收、上下文管理和资源调度。]]></description>
+      <source url="https://www.mindorabot.com/news/">触乐</source>
+    </item>
+    <item>
+      <title><![CDATA[Xbox CEO 肯定 AI 游戏工具：降低游戏开发门槛]]></title>
+      <link><![CDATA[https://gamesbeat.com/xbox-ceo-asha-sharma-praises-ai-game-tools-for-lowering-barriers-to-game-development/]]></link>
+      <guid isPermaLink="false">2027-01-02-xbox-ceo-asha-sharma-praises-e24795</guid>
+      <pubDate>Sat, 02 Jan 2027 04:49:00 GMT</pubDate>
+      <description><![CDATA[Xbox CEO Asha Sharma 在元旦发文肯定 AI 游戏工具，认为它们正在降低新游戏创作门槛。虽然报道未披露具体工具或数据，但对独立开发者而言，平台高管的正向表态意味着 AI 辅助制作正从技术尝鲜走向更广泛的工作流。]]></description>
+      <source url="https://www.mindorabot.com/news/">GamesBeat</source>
+    </item>
+    <item>
+      <title><![CDATA[Xbox CEO：AI 正加速降低游戏创作门槛]]></title>
+      <link><![CDATA[https://www.ithome.com/1/050/849.htm]]></link>
+      <guid isPermaLink="false">2027-01-01-xbox-ceo-12-2026-c2832e</guid>
+      <pubDate>Fri, 01 Jan 2027 23:21:59 GMT</pubDate>
+      <description><![CDATA[Xbox CEO 阿莎·夏尔马表示，2026 年 12 月单月诞生的游戏可能已超过此前游戏行业历史总量。她认为，游戏长期受制于成本与制作难度，而 AI 正在松动这些门槛，并将在 2027 年进一步推动低成本、高算力密度的游戏创作。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[Meta-Infer 开源：16 张 PCIe 卡跑出 10 万元月结余]]></title>
+      <link><![CDATA[https://www.qbitai.com/2027/01/520603.html]]></link>
+      <guid isPermaLink="false">2027-01-01-ai-infra-fe3c82</guid>
+      <pubDate>Fri, 01 Jan 2027 08:22:55 GMT</pubDate>
+      <description><![CDATA[AI Infra 企业石科技以 Apache 2.0 协议开源生产级推理引擎 Meta-Infer，并披露 559 处补丁。其 16 卡集群测算月结余约 10.25 万元。对游戏开发者而言，这项面向真实 Agent 流量的推理优化，直接关系到本地模型、对话 NPC 与生成式工作流的运行成本。]]></description>
+      <source url="https://www.mindorabot.com/news/">量子位</source>
+    </item>
+    <item>
+      <title><![CDATA[Grok 5 调度 350 个智能体，生成旧金山开放世界竞速游戏]]></title>
+      <link><![CDATA[https://www.ithome.com/1/050/764.htm]]></link>
+      <guid isPermaLink="false">2027-01-01-grok-1609-b210ea</guid>
+      <pubDate>Fri, 01 Jan 2027 06:32:41 GMT</pubDate>
+      <description><![CDATA[Grok 5 测试版演示了一款浏览器竞速游戏，将旧金山制作为可驾驶赛道，并调度 350 多个 AI 智能体参与构建。游戏包含 17.5 万幢建筑、超过 1609 公里道路和 150 多个任务。它展示了通用模型统筹智能体完成大型互动内容原型的潜力。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[微软因AI训练条款与声优分歧，Fable多语种配音取消]]></title>
+      <link><![CDATA[https://www.ithome.com/1/050/675.htm]]></link>
+      <guid isPermaLink="false">2026-12-31-ai-1fea31</guid>
+      <pubDate>Thu, 31 Dec 2026 23:20:45 GMT</pubDate>
+      <description><![CDATA[据 IT之家 报道，微软与配音演员在允许使用游戏录音训练生成式 AI 的条款上未能达成一致，《神鬼寓言》因此取消法语、卡斯蒂利亚西班牙语和意大利语配音。对游戏制作方而言，AI 语音训练若未事先明确授权、使用范围和退出机制，可能直接抬高多语言本地化成本与发行风险。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[《不问凡尘》销量破50万，AI游戏完成玩家验证]]></title>
+      <link><![CDATA[https://store.steampowered.com/news/app/4209920/view/762960796751761447]]></link>
+      <guid isPermaLink="false">2026-12-31-50-27e445</guid>
+      <pubDate>Thu, 31 Dec 2026 16:33:20 GMT</pubDate>
+      <description><![CDATA[创新 AI 游戏《不问凡尘》总销量突破 50 万份。团队称上线前曾担忧玩家接受度，但市场反馈证明 AI 新奇体验已获得一定规模的用户认可；针对结丹期的反馈仍在持续修改。]]></description>
+      <source url="https://www.mindorabot.com/news/">Steam 新闻</source>
+    </item>
+    <item>
+      <title><![CDATA[腾讯将游戏 AI 创新列为核心业务方向]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535199.html]]></link>
+      <guid isPermaLink="false">2026-12-31-gamerbee-f76738</guid>
+      <pubDate>Thu, 31 Dec 2026 15:46:13 GMT</pubDate>
+      <description><![CDATA[腾讯发布 2026 年全员内部信，称游戏业务持续深耕核心技术与 AI 创新，并提出继续发展 AI 新业务。对游戏开发者而言，这意味着 AI 不再只是单点工具，而可能进一步进入研发流程、内容生产和产品运营环节。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[益世界用AI重构广告素材生产，《疯狂水世界》把广告做成连续漫剧]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535198.html]]></link>
+      <guid isPermaLink="false">2026-12-31-gamerbee-000c7b</guid>
+      <pubDate>Thu, 31 Dec 2026 15:42:08 GMT</pubDate>
+      <description><![CDATA[益世界在2026 OEGC巨量引擎游戏行业大会上拆解了《疯狂水世界》的AI宣发实践：团队让AI识别玩家评论、提炼核心元素，并参与定制脚本和素材生成，再经测试与铺量形成稳定工作流，把零散广告升级为可持续追更的漫剧式素材矩阵。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[游戏 IP 对接会讨论 AI 成为产业基础设施]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535197.html]]></link>
+      <guid isPermaLink="false">2026-12-31-ip-6c61f8</guid>
+      <pubDate>Thu, 31 Dec 2026 15:12:13 GMT</pubDate>
+      <description><![CDATA[深圳举行游戏 IP＋跨界交流对接会，议题覆盖线下场景、周边开发、出海协同与科幻 IP 落地。会上提出，当 AI 从工具变成游戏产业基础设施，行业规则和 IP 运营方式都将改变，这对开发者的内容生产与跨界合作有直接影响。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[年度游戏观察：AI 加速冲击游戏行业与创作]]></title>
+      <link><![CDATA[https://www.yystv.cn/p/14833]]></link>
+      <guid isPermaLink="false">2026-12-31-2026-20c14a</guid>
+      <pubDate>Thu, 31 Dec 2026 14:15:00 GMT</pubDate>
+      <description><![CDATA[游研社发布 2026 年年度游戏分享，将 AI 对游戏业的影响列为这一年行业风向变化的重要组成部分。素材未提供具体入选作品及制作案例，但明确指出 AI 已穿透游戏等前沿行业，提示开发者重新评估创作方式与行业竞争环境。]]></description>
+      <source url="https://www.mindorabot.com/news/">游研社</source>
+    </item>
+    <item>
+      <title><![CDATA[《天国：拯救 2》导演独自用 AI 开发开放世界 RPG]]></title>
+      <link><![CDATA[https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg]]></link>
+      <guid isPermaLink="false">2026-12-31-kingdom-come-deliverance-director-daniel-590721</guid>
+      <pubDate>Thu, 31 Dec 2026 14:13:40 GMT</pubDate>
+      <description><![CDATA[《天国：拯救 2》导演 Daniel Vávra 正独立开发一款开放世界 RPG 原型，使用 AI 与 Unreal Engine 完成制作。这一实践把 AI 从辅助功能推向单人开发完整游戏原型的核心工作流，也为小团队降低内容生产成本提供了值得验证的案例。]]></description>
+      <source url="https://www.mindorabot.com/news/">Eurogamer</source>
+    </item>
+    <item>
+      <title><![CDATA[AI 推动游戏重制复兴，老作品低成本重启有了新路径]]></title>
+      <link><![CDATA[http://www.chuapp.com/article/291883.html]]></link>
+      <guid isPermaLink="false">2026-12-31-chulearn-0cf444</guid>
+      <pubDate>Thu, 31 Dec 2026 11:26:49 GMT</pubDate>
+      <description><![CDATA[触乐年终观察指出，AI 不仅重塑新游戏产业链，也开始推动老游戏复兴。文章以 Remake、Reboot 与 Remastered 为线索，梳理经典作品重新面向玩家市场的方式，以及 AI 对其成本、制作流程和 IP 开发的潜在影响。]]></description>
+      <source url="https://www.mindorabot.com/news/">触乐</source>
+    </item>
+    <item>
+      <title><![CDATA[3GA用AI制作颁奖影片，验证游戏内容传播的新工作流]]></title>
+      <link><![CDATA[https://www.gcores.com/videos/224203]]></link>
+      <guid isPermaLink="false">2026-12-31-3ga-e9a7c0</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[由玩家自建的3GA年度游戏大赏已完成投票，并发布约15分钟颁奖影片。网站由群友开发，影片的剪辑、字幕、混音等环节则由成员利用业余时间借助AI完成，为独立团队如何以低成本制作游戏相关内容提供了具体案例。]]></description>
+      <source url="https://www.mindorabot.com/news/">机核</source>
+    </item>
+    <item>
+      <title><![CDATA[Game UI Database 遭 AI 仿站，开发者原创资源版权再受冲击]]></title>
+      <link><![CDATA[https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/]]></link>
+      <guid isPermaLink="false">2026-12-31-is-call-to-arms-says-6aa550</guid>
+      <pubDate>Thu, 31 Dec 2026 03:06:04 GMT</pubDate>
+      <description><![CDATA[知名游戏开发资源 Game UI Database 出现一个由 AI 快速生成的仿冒网站，原作者称这是“战斗号召”。事件虽未披露仿站使用了什么模型或具体制作流程，却直接暴露游戏开发资源在 AI 时代的版权与信任风险。]]></description>
+      <source url="https://www.mindorabot.com/news/">PC Gamer</source>
+    </item>
+    <item>
+      <title><![CDATA[Epic CEO：AI 低质游戏难撼动优质游戏的玩家地位]]></title>
+      <link><![CDATA[https://www.ithome.com/1/050/075.htm]]></link>
+      <guid isPermaLink="false">2026-12-30-epic-ceo-ai-29b5ce</guid>
+      <pubDate>Wed, 30 Dec 2026 23:43:07 GMT</pubDate>
+      <description><![CDATA[Epic Games CEO 蒂姆·斯威尼认为，AI 氛围编程虽让大量低质量游戏涌入商店，却不会改变优质游戏长期占据玩家时间的格局。对开发者而言，AI 的关键价值不是批量产出内容，而是把生产力提升数倍，同时继续确保作品质量。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[Tim Sweeney：开发者只剩几个月适应 AI 游戏工作流]]></title>
+      <link><![CDATA[https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/]]></link>
+      <guid isPermaLink="false">2026-12-30-tim-sweeney-says-game-developers-27fb0d</guid>
+      <pubDate>Wed, 30 Dec 2026 20:01:00 GMT</pubDate>
+      <description><![CDATA[Epic Games CEO Tim Sweeney 表示，AI 已开始成为传统游戏开发的可行替代方案，开发商只剩几个月调整工作流。他同时强调，更快生成原型不等于更快完成生产，更低成本的作品也未必能留住玩家。]]></description>
+      <source url="https://www.mindorabot.com/news/">80 Level</source>
+    </item>
+    <item>
+      <title><![CDATA[Steam 年度畅销榜仅三成为 2026 年新游]]></title>
+      <link><![CDATA[https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year]]></link>
+      <guid isPermaLink="false">2026-12-30-30-of-100-best-selling-1a1fc2</guid>
+      <pubDate>Wed, 30 Dec 2026 16:49:00 GMT</pubDate>
+      <description><![CDATA[Steam 年度最畅销的 100 款产品中，只有 30 款于 2026 年发布。报道同时指出 AI 垃圾内容泛滥、Next Fest 筛选体验恶化，以及行业裁员和工作室关闭。对独立开发者而言，这既暴露了市场对低质量 AI 产品的抵触，也说明新品必须依靠实际品质与口碑突破老游戏积累的优势。]]></description>
+      <source url="https://www.mindorabot.com/news/">Game Informer</source>
+    </item>
+    <item>
+      <title><![CDATA[大厂集体转向休闲游戏，AI 平台进入研发发行体系]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535193.html]]></link>
+      <guid isPermaLink="false">2026-12-30-gamerbee-c6c79a</guid>
+      <pubDate>Wed, 30 Dec 2026 10:13:24 GMT</pubDate>
+      <description><![CDATA[腾讯、网易、米哈游、点点互动等厂商正在加码二合、混合休闲和生活模拟，休闲游戏已从补充品类升级为长期增长业务。其中，中手游尝试借助 AI 平台搭建海外休闲游戏研发与发行体系，说明 AI 正开始进入游戏公司的产品测试、运营和全球发行流程。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[《Marbles on Stream》开发者回应抵制：不会放弃 AI 工具]]></title>
+      <link><![CDATA[https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds]]></link>
+      <guid isPermaLink="false">2026-12-29-marbles-on-stream-developer-says-da2edb</guid>
+      <pubDate>Tue, 29 Dec 2026 15:52:10 GMT</pubDate>
+      <description><![CDATA[Pixel by Pixel Studios 表示，尽管《Marbles on Stream》因使用生成式 AI 引发主播抵制和 Steam 差评，CEO 仍明确表示工作室不会停止使用 AI 工具。这把游戏开发中的效率收益与玩家信任、平台口碑之间的冲突推到了台前。]]></description>
+      <source url="https://www.mindorabot.com/news/">Eurogamer</source>
+    </item>
+    <item>
+      <title><![CDATA[AI 时代，UGC 平台如何迎来第二增长曲线]]></title>
+      <link><![CDATA[http://www.chuapp.com/article/291879.html]]></link>
+      <guid isPermaLink="false">2026-12-29-ai-ugc-d202d7</guid>
+      <pubDate>Tue, 29 Dec 2026 11:45:00 GMT</pubDate>
+      <description><![CDATA[《和平精英》绿洲启元披露 DAU 超 5800 万、累计游玩超 700 亿次，2026 年激励金额超过 3 亿元。已有 UGC 团队将 AI 视为后 AI 时代的机会，但现有素材尚未展示 AI 在具体制作环节中的直接应用。]]></description>
+      <source url="https://www.mindorabot.com/news/">触乐</source>
+    </item>
+    <item>
+      <title><![CDATA[AI 游戏供给爆发，Steam 与 TapTap Play 分道扬镳]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535189.html]]></link>
+      <guid isPermaLink="false">2026-12-29-steam-ai-2e876b</guid>
+      <pubDate>Tue, 29 Dec 2026 10:42:18 GMT</pubDate>
+      <description><![CDATA[批量生成的 AI Demo 已让 Steam 审核与曝光资源承压，Valve 取消原定新品节并拒绝第三方试玩活动；同期 TapTap Play 上线免下载、即点即玩的轻量游戏平台。两种路线反映出 AI 正在把行业供给从重资产产品推向快速生成与低成本试玩。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[《NOIA》首曝：AI工具已进入互动影游制作流程]]></title>
+      <link><![CDATA[https://www.gcores.com/articles/224147]]></link>
+      <guid isPermaLink="false">2026-12-29-noia-pv-cbfa27</guid>
+      <pubDate>Tue, 29 Dec 2026 03:04:25 GMT</pubDate>
+      <description><![CDATA[悬疑恋爱互动影游《NOIA：伊始之梦与终焉之境》公开首曝PV与Steam商店页。作品以番剧级动画结合多线分支叙事，并明确透露开发过程中使用AI工具辅助动画演出与内容生产，为小团队降低互动内容制作成本提供了新案例。]]></description>
+      <source url="https://www.mindorabot.com/news/">机核</source>
+    </item>
+    <item>
+      <title><![CDATA[Steam 不应封禁 AI 游戏，Pocketpair 主张交给评价机制筛选]]></title>
+      <link><![CDATA[https://www.ithome.com/1/048/827.htm]]></link>
+      <guid isPermaLink="false">2026-12-28-pocketpair-steam-ai-e99e67</guid>
+      <pubDate>Mon, 28 Dec 2026 23:53:31 GMT</pubDate>
+      <description><![CDATA[《幻兽帕鲁》开发商 Pocketpair 高管表示，Steam 不应禁止使用生成式 AI 的游戏上架，而可借助评价机制淘汰低质作品，并预测平台将增加相关标签。该立场直接触及 AI 辅助开发、商店治理与玩家筛选之间的关系。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[Tabletop Simulator 开发者承认使用 AI 辅助编程]]></title>
+      <link><![CDATA[https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/]]></link>
+      <guid isPermaLink="false">2026-12-28-tabletop-simulator-dev-uses-ai-a59832</guid>
+      <pubDate>Mon, 28 Dec 2026 22:42:48 GMT</pubDate>
+      <description><![CDATA[在社区怀疑其使用 AI 生成美术后，Berserk Games 回应称开发中采用了“AI 辅助编程”，但否认使用 AI 生成美术。对独立开发者而言，这一表态划清了代码辅助与美术生成在开发披露中的边界，也凸显玩家对作品来源的敏感度。]]></description>
+      <source url="https://www.mindorabot.com/news/">PC Gamer</source>
+    </item>
+    <item>
+      <title><![CDATA[《Deus Ex》编剧谈 AI 时代：创作世界观不能外包给模型]]></title>
+      <link><![CDATA[https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/]]></link>
+      <guid isPermaLink="false">2026-12-28-deus-ex-to-think-marxism-89dcb3</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[《Deus Ex》编剧认为，如果这款游戏诞生于 AI 时代，开发者或许必须进一步思考马克思主义等社会议题。AI 可以影响内容生产的速度和形态，却无法替创作者决定作品所处的思想坐标。]]></description>
+      <source url="https://www.mindorabot.com/news/">PC Gamer</source>
+    </item>
+    <item>
+      <title><![CDATA[不会编程的前策划用AI独立做出游戏]]></title>
+      <link><![CDATA[http://www.chuapp.com/article/291877.html]]></link>
+      <guid isPermaLink="false">2026-12-28-ai-099163</guid>
+      <pubDate>Mon, 28 Dec 2026 11:12:00 GMT</pubDate>
+      <description><![CDATA[前游戏策划阿彦借助DeepSeek、豆包、Cursor、Claude Code和Codex等工具，独立开发并发行弹幕射击游戏《Ogun Warrior》。这一案例表明，AI可以降低代码与原型制作门槛，但数值设计、发行、本地化和玩家反馈仍是独立开发者必须亲自解决的环节。]]></description>
+      <source url="https://www.mindorabot.com/news/">触乐</source>
+    </item>
+    <item>
+      <title><![CDATA[心动上线AI游戏平台，Epic加码生成式AI]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535185.html]]></link>
+      <guid isPermaLink="false">2026-12-28-slg-ai-e6ee1b</guid>
+      <pubDate>Mon, 28 Dec 2026 10:05:37 GMT</pubDate>
+      <description><![CDATA[心动公司宣布上线AI游戏平台，Epic Games也把生成式AI视为加快游戏开发与运营的重要手段。两条动态共同指向同一变化：AI正从单点内容生成工具进入游戏研发和发行流程，团队能否及早采用，可能直接影响开发效率与岗位竞争力。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[AI短片冲击下，大厂为何继续加码游改电影]]></title>
+      <link><![CDATA[https://www.youxituoluo.com/535184.html]]></link>
+      <guid isPermaLink="false">2026-12-28-ai-30c4c9</guid>
+      <pubDate>Mon, 28 Dec 2026 09:53:47 GMT</pubDate>
+      <description><![CDATA[索尼影业公布真人版《塞尔达传说》预告，海外游戏IP影视化继续升温。与此同时，粉丝借AI快速制作短片和改编内容，正从宣发补充变成低成本竞争者。游戏厂商因此既要扩大IP叙事半径，也要面对版权边界、授权治理和观众审美变化。]]></description>
+      <source url="https://www.mindorabot.com/news/">游戏陀螺</source>
+    </item>
+    <item>
+      <title><![CDATA[2026年佳作揭示AI为何成为游戏行业的反派]]></title>
+      <link><![CDATA[https://www.gamespot.com/articles/2026s-best-games-showed-ai-for-the-villain-it-truly-is/]]></link>
+      <guid isPermaLink="false">2026-12-28-2026s-best-games-showed-ai-3bd297</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[GameSpot将2026年的游戏佳作放在同一篇文章中审视AI，标题直指其可能扮演的反派角色。由于可抓取正文为空，现有信息只能确认文章涉及《007 First Light》《Pragmata》等作品；其具体观点与AI在制作流程中的应用仍需等待原文核验。]]></description>
+      <source url="https://www.mindorabot.com/news/">GameSpot</source>
+    </item>
+    <item>
+      <title><![CDATA[大模型 Token 治理指南：按任务控制游戏 AI 成本]]></title>
+      <link><![CDATA[https://www.qbitai.com/2026/12/519889.html]]></link>
+      <guid isPermaLink="false">2026-12-28-20-80-token-262889</guid>
+      <pubDate>Mon, 28 Dec 2026 02:58:09 GMT</pubDate>
+      <description><![CDATA[腾讯云发布《企业级Token治理实践指南》，指出企业约 20% 的 AI 任务可能消耗 80% 乃至更多 Token 支出。对游戏团队而言，按任务追踪模型调用、区分有效产出与无效重试，正在成为控制 AI 制作成本的基础能力。]]></description>
+      <source url="https://www.mindorabot.com/news/">量子位</source>
+    </item>
+    <item>
+      <title><![CDATA[英伟达首席数字艺术家谈AI：别只盯着岗位替代]]></title>
+      <link><![CDATA[https://www.yystv.cn/p/14819]]></link>
+      <guid isPermaLink="false">2026-12-27-ai-d6d781</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[英伟达首席数字艺术家许喆隆接受魔型志专访，讨论AI持续提升3D生成能力后，3D学习者日益年轻、从业焦虑随之出现的现象。他认为，创作者仍需认真学习，把AI视为工作方式变化的一部分，而非只关注岗位是否被替代。]]></description>
+      <source url="https://www.mindorabot.com/news/">游研社</source>
+    </item>
+    <item>
+      <title><![CDATA[GPT 6.3 Astra未解决的3D细节，字节新模型拿下了]]></title>
+      <link><![CDATA[https://www.yystv.cn/p/14815]]></link>
+      <guid isPermaLink="false">2026-12-27-gpt6-astra-676d9d</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[围绕GPT 6.3 Astra生成3D模型时难以满足精细效果的问题，字节跳动的新模型展示了更强的细节处理能力。素材以xQc的3D开发实践为引子，指向AI生成模型从“能产出”继续迈向“可控制、可交付”的游戏资产生成竞争。]]></description>
+      <source url="https://www.mindorabot.com/news/">游研社</source>
+    </item>
+    <item>
+      <title><![CDATA[从3A单机到AI原生游戏，深圳路演展现AI游戏新方向]]></title>
+      <link><![CDATA[https://www.yystv.cn/p/14814]]></link>
+      <guid isPermaLink="false">2026-12-27-3a-ai-4c4ca3</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[Gametopia游托邦第三批入驻遴选路演展示了9支游戏团队，项目覆盖3A单机、AI原生游戏和体感硬件。其中，AI已被用于探索游戏形态与创新玩法，为独立开发者提供了从概念到成品的新路径。]]></description>
+      <source url="https://www.mindorabot.com/news/">游研社</source>
+    </item>
+    <item>
+      <title><![CDATA[PlayStation 更新隐私政策，玩家数据可用于 AI 训练]]></title>
+      <link><![CDATA[https://www.ithome.com/1/048/017.htm]]></link>
+      <guid isPermaLink="false">2026-12-27-playstation-ai-98c5fd</guid>
+      <pubDate>Sun, 27 Dec 2026 01:07:00 GMT</pubDate>
+      <description><![CDATA[索尼在 PlayStation 新版隐私政策中表示，可能使用玩家个人信息开发与训练 AI 和机器学习模型，但未提供退出选项。相关数据涵盖聊天内容、客服录音、游戏录像与操作记录等，对依赖玩家测试、行为数据和用户生成内容改进游戏体验的团队构成数据合规提醒。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[AI 辅助开发多人模式，PS2 游戏《Jak X》移植 PC]]></title>
+      <link><![CDATA[https://www.ithome.com/1/048/014.htm]]></link>
+      <guid isPermaLink="false">2026-12-27-ps2-jak-combat-racing-pc-c1844c</guid>
+      <pubDate>Sun, 27 Dec 2026 00:53:11 GMT</pubDate>
+      <description><![CDATA[粉丝团队 OpenGOAL 将《Jak X: Combat Racing》反编译移植至 PC，Project Reborn 则借助其成果加入多人模式，并使用 AI 辅助编写代码、逐版本人工审查测试。案例显示，AI 已进入游戏移植和功能开发流程，同时项目对代码来源与审核责任仍有明确边界。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[美英玩家抵制AI生成游戏，独立开发者须重做信任策略]]></title>
+      <link><![CDATA[https://www.ithome.com/1/047/978.htm]]></link>
+      <guid isPermaLink="false">2026-12-26-25-pc-ai-23-70baec</guid>
+      <pubDate>Sat, 26 Dec 2026 13:13:53 GMT</pubDate>
+      <description><![CDATA[贝恩调查显示，美英每周至少游玩一次 PC 或主机游戏的玩家中，25% 拒绝接触完全或部分由 AI 生成的游戏，手游玩家抵制率升至 23%。玩家对核心环节使用 AI 尤其敏感，AI 制作方案正从降本卖点转为产品信任风险。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[天胜一号点亮：3D近存GPGPU以垂直堆叠破大模型推理存储墙]]></title>
+      <link><![CDATA[https://www.ithome.com/1/047/902.htm]]></link>
+      <guid isPermaLink="false">2026-12-26-dram-3d-gpgpu-463de8</guid>
+      <pubDate>Sat, 26 Dec 2026 07:59:12 GMT</pubDate>
+      <description><![CDATA[新紫光集团旗下智遨通自主研发的全球首款3D近存大算力GPGPU芯片“天胜一号”在天津点亮，测试科目全部通过。该芯片采用四层DRAM与两层逻辑芯片垂直堆叠，不依赖HBM3/HBM4，单芯容量可达120GB，统一内存与近存计算共用一套软件栈，开发者可沿用熟悉的GPU编程方式迁移模型并对关键算子做近存优化。]]></description>
+      <source url="https://www.mindorabot.com/news/">IT之家</source>
+    </item>
+  </channel>
+</rss>
